@@ -57,6 +57,10 @@ useful flags:
 - `--seed N` - with --chunk-delay, jitter each chunk's delay between 0.5x
   and 1.5x of the base, deterministically. same seed, same timing, every run.
 - `-v` - log hits and misses.
+- `--port N` - listen somewhere other than 11434. works on record too.
+- `--tape-dir DIR` - tapes live in `./tapes` by default. this points
+  somewhere else, and every tape command takes it (record, replay, list,
+  show, rm, diff).
 
 ## tapes
 
